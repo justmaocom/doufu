@@ -1,6 +1,6 @@
 # Composing the doufang
 
-Design directly on the red diamond. Honour any placement the user requested. Otherwise, let the photo determine where the eye goes first and how it reaches the greeting. Centring, a frame, a border, and lettering in the four tips are independent choices. Use any of them only when they serve this image.
+Centre the red diamond on the canvas with 5% clear space at each tip. Design within the paper. Honour any placement the user requested. Otherwise, let the photo determine where the eye goes first and how it reaches the greeting. Centring the subject, a frame, a border, and lettering in the four tips are independent choices. Use any of them only when they serve this image.
 
 ## Write [Layout] and [Text] together
 
