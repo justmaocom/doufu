@@ -16,7 +16,7 @@
 
 Doufu is an agent skill that turns a portrait, pet photo, landscape, or brand logo into a personalized Lunar New Year red envelope design. It arranges the artwork and a four-character greeting on a *doufang*, a square of red paper turned on its point. The name Doufu joins the *dou* of doufang with *fu*, good fortune.
 
-## One cat, four styles
+## One cat, twelve styles
 
 <table>
   <tr>
@@ -39,12 +39,52 @@ Doufu is an agent skill that turns a portrait, pet photo, landscape, or brand lo
       <strong>Ink painting</strong>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./docs/styles/05-retro.png"><img src="./docs/styles/05-retro.png" alt="A black cat looks up at an arch of hand-painted cream letters with deep teal shadows"></a><br>
+      <strong>Vintage shop sign</strong>
+    </td>
+    <td align="center" width="50%">
+      <a href="./docs/styles/06-geometric.png"><img src="./docs/styles/06-geometric.png" alt="Arcs and triangles form a black cat with a column of type parallel to its front leg"></a><br>
+      <strong>Geometric art</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./docs/styles/07-crayon.png"><img src="./docs/styles/07-crayon.png" alt="Violet crayon strokes follow the cat’s fur beneath two columns of yellow handwriting"></a><br>
+      <strong>Wax crayon</strong>
+    </td>
+    <td align="center" width="50%">
+      <a href="./docs/styles/08-clay.png"><img src="./docs/styles/08-clay.png" alt="A coil of black clay forms the tail, with raised ivory lettering below the paws"></a><br>
+      <strong>Clay relief</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./docs/styles/09-nianhua.png"><img src="./docs/styles/09-nianhua.png" alt="Curled jade clouds echo the cat’s tail in a woodblock print with bold yellow lettering"></a><br>
+      <strong>New Year woodblock print</strong>
+    </td>
+    <td align="center" width="50%">
+      <a href="./docs/styles/10-papercut.png"><img src="./docs/styles/10-papercut.png" alt="Crescent cuts in red paper trace the curve of the cat’s tail around the signature"></a><br>
+      <strong>Papercut</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./docs/styles/11-gilded.png"><img src="./docs/styles/11-gilded.png" alt="Fine gold foil lines trace the cat’s profile beside a vertical greeting on wine-red paper"></a><br>
+      <strong>Gold foil</strong>
+    </td>
+    <td align="center" width="50%">
+      <a href="./docs/styles/12-chibi.png"><img src="./docs/styles/12-chibi.png" alt="A wide-eyed black cat with an oversized head looks up at playful cream brush lettering"></a><br>
+      <strong>Chibi</strong>
+    </td>
+  </tr>
 </table>
 
 ## Features
 
 - Doufu identifies **distinctive details** to preserve, such as a person’s smile, a cat’s markings, a landmark’s silhouette, or the shape of a logo.
-- Doufu recommends a **contemporary style** based on your photo. Choose a typographic poster, risograph, jacquard or ink painting. You can also request a traditional New Year print, papercut, gold foil, chibi or describe your own idea.
+- Pick any of the **12 styles** above or describe your own. If you leave the choice open, Doufu recommends one of the first eight based on your photo.
 - Doufu checks the lunar calendar and suggests **three four-character greetings** based on the zodiac animal and your photo. Pick one or write your own. You can also add a signature of up to 10 characters. The lettering uses Traditional Chinese.
 - The subject’s pose, gaze, or silhouette guides the **layout** of the text and decorations.
 - Doufu **checks the image** for accurate text, orientation, likeness, and composition. If it spots a problem, it makes up to two more attempts.
@@ -103,11 +143,15 @@ Attach a photo and ask Doufu to turn it into a New Year greeting.
 
 > Turn this photo of my cat into a Lunar New Year doufang red envelope.
 
-For example, try two different layouts for a cat with a curled tail.
+Try different layouts for the same photo of a cat with a curled tail.
 
 > Make a typographic poster. Bring the crop in close and line up the greeting with the cat’s chin.
 
 > Try a risograph print. Show the whole cat and tuck the signature inside the curl of its tail.
+
+> Make it look like a vintage Taiwanese shop sign. Arch the hand-painted greeting above the cat’s ears.
+
+> Try a geometric design. Draw the tail as a circular arc and line up the greeting with the cat’s front leg.
 
 Doufu asks about any missing choices in one message. Reply with a greeting number or type your own four characters. If you already have a greeting in mind, include it with your photo. Doufu uses its recommendations for choices you skip, then generates and checks the image.
 

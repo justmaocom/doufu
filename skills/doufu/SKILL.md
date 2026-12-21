@@ -4,7 +4,7 @@ description: Redesign a user's photo (portrait, pet, landscape, or brand logo) i
 license: MIT
 metadata:
   author: JustMao
-  version: "1.1.0"
+  version: "1.2.0"
   homepage: https://github.com/justmaocom/doufu
 ---
 
@@ -18,7 +18,7 @@ Talk to the user in the language they write in. The prompt stays in English, wit
 
 1. Look at the photo and follow the relevant guidance in `references/subjects.md` for a `person`, `pet`, `landscape`, or `logo`. Note 3 to 6 visible traits that identify the subject. Also notice what gives this particular image its shape or movement, such as a shared glance, a sweeping tail, the arc of a windswept tree, or the proportions of a wordmark.
 2. Follow `references/phrases.md` for the greeting and signature. If any choices are missing, ask only about those in one message and wait for the reply.
-   - If the style is open, follow `references/styles.md` to recommend a contemporary treatment, explain how it would use one feature of the photo and list the alternatives. Honour a preference for a classic style or a custom direction.
+   - If the style is open, follow `references/styles.md` to recommend one style, explain how it would use one feature of the photo and list the alternatives. Honour a style the user has already described, even in a few words.
    - Offer three numbered four-character greetings. Invite the user to pick a number or type their own four characters.
    - Show the proposed signature and invite a custom one of up to 10 characters.
    - Use the recommended choices for skipped items. If the user rejects all greetings or chooses custom input without supplying text, ask for their wording and wait before generating.
