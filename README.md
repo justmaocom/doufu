@@ -15,11 +15,11 @@
   <a href="./README.zh-CN.md">简体中文</a>
 </p>
 
-Doufu is an agent skill that turns a portrait, pet photo, or brand logo into a personalized Lunar New Year red envelope design. It arranges the artwork and a four-character greeting on a *doufang* (斗方), a square of red paper turned on its point. The name 斗福 (*dòu fú*) joins the 斗 of doufang with 福, good fortune.
+Doufu is an agent skill that turns a portrait, pet photo, landscape, or brand logo into a personalized Lunar New Year red envelope design. It arranges the artwork and a four-character greeting on a *doufang* (斗方), a square of red paper turned on its point. The name 斗福 (*dòu fú*) joins the 斗 of doufang with 福, good fortune.
 
 ## Features
 
-- Doufu identifies **distinctive details** to preserve, such as a person’s smile, a cat’s markings, or the shape of a logo.
+- Doufu identifies **distinctive details** to preserve, such as a person’s smile, a cat’s markings, a landmark’s silhouette, or the shape of a logo.
 - Pick one of **four styles** or let Doufu recommend one based on your photo. Options include traditional New Year prints (年畫), papercut (剪紙), gold foil (燙金), and chibi (Q 版).
 - Choose a **greeting** from zodiac puns, family wishes, or business greetings. You can add a signature of up to 10 characters. The lettering uses Traditional Chinese.
 - The subject’s pose, gaze, or silhouette guides the **layout** of the text and decorations.
@@ -104,7 +104,7 @@ Doufu asks about the style, greeting, and signature in one message. It uses defa
     │   └── openai.yaml      # Codex display name, icons, and default prompt
     ├── assets/              # Transparent icons for the skill and both plugins
     └── references/
-        ├── subjects.md      # Portrait, pet, and logo details
+        ├── subjects.md      # Portrait, pet, landscape, and logo details
         ├── styles.md        # Four art styles
         ├── phrases.md       # Greetings and signatures, updated yearly
         └── format.md        # Composition guidelines

@@ -1,10 +1,10 @@
 ---
 name: doufu
-description: Redesign a user's photo (portrait, pet, or brand logo) into a personalized Lunar New Year doufang (斗方) red-envelope image. Use when the user attaches a photo and asks for a doufang, red envelope (紅包), spring couplet (春聯), or New Year greeting image.
+description: Redesign a user's photo (portrait, pet, landscape, or brand logo) into a personalized Lunar New Year doufang (斗方) red-envelope image. Use when the user attaches a photo and asks for a doufang, red envelope (紅包), spring couplet (春聯), or New Year greeting image.
 license: MIT
 metadata:
   author: JustMao
-  version: "1.0.0"
+  version: "1.1.0"
   homepage: https://github.com/justmaocom/doufu
 ---
 
@@ -16,7 +16,7 @@ Talk to the user in the language they write in. The prompt stays in English, wit
 
 ## Steps
 
-1. Look at the photo and follow the relevant guidance in `references/subjects.md` for a `person`, `pet`, or `logo`. Note 3 to 6 visible traits that identify the subject. Also notice what gives this particular image its shape or movement, such as a shared glance, a sweeping tail, or the proportions of a wordmark.
+1. Look at the photo and follow the relevant guidance in `references/subjects.md` for a `person`, `pet`, `landscape`, or `logo`. Note 3 to 6 visible traits that identify the subject. Also notice what gives this particular image its shape or movement, such as a shared glance, a sweeping tail, the arc of a windswept tree, or the proportions of a wordmark.
 2. Ask about any missing choices in one message, and use the default for anything they skip:
    - Style: recommend one from `references/styles.md` that suits what you saw in this photo, and list the others.
    - Greeting: offer three four-character candidates from `references/phrases.md`.
@@ -29,7 +29,7 @@ Talk to the user in the language they write in. The prompt stays in English, wit
 ## Prompt template
 
 ```
-Using the attached photo as reference, design a square 1:1 Lunar New Year image. Show the full red square of paper turned 45 degrees into a diamond against a plain off-white background. Keep the artwork and lettering on the paper.
+Using the attached photo as reference, design a square 1:1 Lunar New Year image. Show the full red square of paper turned 45 degrees into a diamond, with a margin of plain off-white background beyond all four tips. Keep the artwork and lettering on the paper.
 
 [Layout] <Describe how a specific feature of the photo shapes the subject's scale and position, the space for lettering, and the surrounding forms. Give one concrete composition.>
 
@@ -47,10 +47,10 @@ No other text, watermarks, or seal inscriptions.
 ## Generate
 
 - You have a built-in image tool: attach the user's photo and generate with the prompt.
-- You have no image tool, but `codex login status` reports you are logged in: run the command below, then open `doufu.png` to check it. Write the prompt inline in the command, and keep `-i` last, because `-i` reads every argument after it as an image path. Codex needs the photo as a file; if the user pasted the image, ask for its file path. The run takes 2 to 4 minutes.
+- You have no image tool, but `codex login status` reports you are logged in: run the command below, then open `doufu.png` to check it. Write the prompt inline in the command. Keep `-i` as the last argument, because `-i` reads every argument after it as an image path, and keep `< /dev/null` so Codex starts without waiting for input. Codex needs the photo as a file; if the user pasted the image, ask for its file path. Codex rewrites the prompt for its own image tool and may regenerate or edit before it answers, so a run takes 2 to 5 minutes. Run the Check below on its result even when Codex reports that it verified the image.
 
   ```
-  codex exec --skip-git-repo-check -s workspace-write "<prompt> Generate with the built-in image tool, then copy the image into the current directory as doufu.png." -i <photo path>
+  codex exec --skip-git-repo-check -s workspace-write "<prompt> Generate with the built-in image tool. Before finishing, compare every character with [Text], and check the reading order, the traits in [Subject], and the composition in [Layout]. Fix anything that differs with the image tool, then copy the final image into the current directory as doufu.png." -i <photo path> < /dev/null
   ```
 
 - Neither: put the full prompt in one code block and ask the user to paste it, with the photo, into ChatGPT or another image tool that accepts reference images. Include the four checks below so the user can verify the result.
@@ -61,7 +61,13 @@ Check by eye, item by item. The image fails if any item fails.
 
 1. Text: read every character in the image and compare it against [Text]. Extra, missing, wrong, Simplified, or garbled characters fail.
 2. Orientation: the greeting and signature stand upright and read in the order specified in [Text].
-3. Subject: every trait from step 1 is recognisable in the chosen medium. For papercut or foil, check the shapes and positions of markings. A `logo` keeps its original shapes, colours, and lettering in every style. Image models redraw logos, so small colour shifts pass.
-4. Layout: the full red diamond is visible. Compare the image to [Layout] and [Text]. Does the feature you picked still shape the composition? Check that the lettering fits the intended spaces and neither text nor ornament obscures identifying details. Small differences in margins are fine.
+3. Subject: every trait from step 1 is recognisable in the chosen medium. For papercut or foil, check the shapes and positions of markings. A `landscape` keeps its landmarks in the same relative positions. A `logo` keeps its original shapes, colours, lettering, typeface, and letter spacing in every style. Image models redraw logos, so small colour shifts pass.
+4. Layout: the full red diamond is visible, with off-white background beyond every tip. Compare the image to [Layout] and [Text]. Does the feature you picked still shape the composition? Check that the lettering fits the intended spaces, the signature reads at a glance and stays clear of the paper's edge, and neither text nor ornament obscures identifying details. Small differences in spacing are fine.
 
-To fix a failure, ask for only the failed part if the host supports multi-turn editing, for example "Change only the second character of the greeting to 「氣」 and keep everything else." Otherwise regenerate and append one line to the prompt: "Problem in the previous image: <failed item>."
+To fix a failure, ask for only the failed part when the host supports multi-turn editing, because a fresh generation redraws the whole composition. For example: "Change only the second character of the greeting to 「氣」 and keep everything else." With Codex, run this in the directory that holds `doufu.png`, attaching the previous image first and the photo second:
+
+```
+codex exec --skip-git-repo-check -s workspace-write "Edit the first attached image with the built-in image tool: <fix request> The second attached image is the original photo, for reference only. Make the change with the image tool itself, then copy the edited image over doufu.png." -i doufu.png <photo path> < /dev/null
+```
+
+Otherwise regenerate and append one line to the prompt: "Problem in the previous image: <failed item>."
