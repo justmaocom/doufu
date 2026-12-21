@@ -15,13 +15,13 @@
   <a href="./README.zh-CN.md">简体中文</a>
 </p>
 
-Doufu is an agent skill that turns a portrait, pet photo, or brand logo into a personalized Lunar New Year red envelope design. It arranges the artwork and a four-character greeting on a *doufang* (斗方), a square of red paper turned on its point. The name 斗福 (*dòu fú*) joins the 斗 of doufang with 福, good fortune.
+Doufu is an agent skill that turns a portrait, pet photo, landscape, or brand logo into a personalized Lunar New Year red envelope design. It arranges the artwork and a four-character greeting on a *doufang* (斗方), a square of red paper turned on its point. The name 斗福 (*dòu fú*) joins the 斗 of doufang with 福, good fortune.
 
 ## Features
 
-- Doufu identifies **distinctive details** to preserve, such as a person’s smile, a cat’s markings, or the shape of a logo.
+- Doufu identifies **distinctive details** to preserve, such as a person’s smile, a cat’s markings, a landmark’s silhouette, or the shape of a logo.
 - Pick one of **four styles** or let Doufu recommend one based on your photo. Options include traditional New Year prints (年畫), papercut (剪紙), gold foil (燙金), and chibi (Q 版).
-- Choose a **greeting** from zodiac puns, family wishes, or business greetings. You can add a signature of up to 10 characters. The lettering uses Traditional Chinese.
+- Doufu checks the lunar calendar and suggests **three four-character greetings** based on the zodiac animal and your photo. Pick one or write your own. You can also add a signature of up to 10 characters. The lettering uses Traditional Chinese.
 - The subject’s pose, gaze, or silhouette guides the **layout** of the text and decorations.
 - Doufu **checks the image** for accurate text, orientation, likeness, and composition. If it spots a problem, it makes up to two more attempts.
 
@@ -79,7 +79,9 @@ Attach a photo and ask Doufu to turn it into a New Year greeting.
 
 > Turn this photo of my cat into a Lunar New Year doufang red envelope.
 
-Doufu asks about the style, greeting, and signature in one message. It uses defaults for any choices you skip, then generates and checks the image.
+Doufu asks about any missing choices in one message. Reply with a greeting number or type your own four characters. If you already have a greeting in mind, include it with your photo. Doufu uses its recommendations for choices you skip, then generates and checks the image.
+
+Doufu defaults to the current lunar year. If you’re preparing for the upcoming Lunar New Year, say so or specify the year or zodiac animal. If Doufu can’t verify the year, it suggests greetings and a signature that work in any year.
 
 ## Privacy
 
@@ -104,15 +106,15 @@ Doufu asks about the style, greeting, and signature in one message. It uses defa
     │   └── openai.yaml      # Codex display name, icons, and default prompt
     ├── assets/              # Transparent icons for the skill and both plugins
     └── references/
-        ├── subjects.md      # Portrait, pet, and logo details
+        ├── subjects.md      # Portrait, pet, landscape, and logo details
         ├── styles.md        # Four art styles
-        ├── phrases.md       # Greetings and signatures, updated yearly
+        ├── phrases.md       # Lunar year lookup, greeting suggestions and signature
         └── format.md        # Composition guidelines
 ```
 
-## Annual updates
+## Releasing updates
 
-Only [phrases.md](skills/doufu/references/phrases.md) contains year-specific details. Update the zodiac animal, the sexagenary cycle year (干支), the Lunar New Year date, and the default signature. Then bump the version to the same new value in `.claude-plugin/plugin.json`, `.codex-plugin/plugin.json`, and `metadata.version` in `skills/doufu/SKILL.md` so existing users can receive the update.
+When publishing a new version, set the same version in `.claude-plugin/plugin.json`, `.codex-plugin/plugin.json`, and `metadata.version` in `skills/doufu/SKILL.md`.
 
 ## License
 

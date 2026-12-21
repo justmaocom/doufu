@@ -10,7 +10,7 @@
     {
       "name": "doufu",
       "source": "./",
-      "description": "Redesign a photo (portrait, pet, or brand logo) into a personalized Lunar New Year doufang (斗方) red-envelope image.",
+      "description": "Redesign a photo (portrait, pet, landscape, or brand logo) into a personalized Lunar New Year doufang (斗方) red-envelope image.",
       "category": "design",
       "homepage": "https://github.com/justmaocom/doufu"
     }
