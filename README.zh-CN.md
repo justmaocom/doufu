@@ -1,0 +1,118 @@
+<p align="center">
+  <img src="./skills/doufu/assets/doufu-512.png" width="128" height="128" alt="Doufu">
+</p>
+
+<h1 align="center">Doufu 斗福</h1>
+
+<p align="center">
+  一张图，斗出你的专属福气。
+</p>
+
+<p align="center">
+  <a href="./README.md">English</a> ·
+  <a href="./README.zh-TW.md">繁體中文</a> ·
+  <strong>简体中文</strong>
+</p>
+
+Doufu 能把人像、宠物照片或品牌 Logo 设计成专属的农历新年斗方红包图。它会将方形红纸转成菱形，根据照片安排主体和四字吉祥话的位置。「斗福」取斗方的「斗」，加上福气的「福」。
+
+## 功能
+
+- Doufu 会找出并保留**主体特征**，例如人物的笑容、猫咪的花纹或 Logo 的轮廓。
+- 你可以从年画、剪纸、烫金、Q 版**四种风格**中挑选，也可以让 Doufu 根据照片推荐。
+- **吉祥话**可选当年生肖的谐音祝福、家庭祝福或商务贺词，另可自定义最多 10 个字的落款。图中文字使用繁体中文。
+- Doufu 会根据照片中的姿态、视线或轮廓**安排文字与装饰的位置**。
+- 生成图片后，Doufu 会**自动检查**文字、方向、主体特征与布局，发现问题时最多重试两次。
+
+## 运行要求
+
+Doufu 会按顺序选择第一种可用的图片生成方式。
+
+1. 运行环境内置的图像生成工具。
+2. 已登录的 [Codex CLI](https://github.com/openai/codex)。可用 `codex login status` 确认登录状态，Doufu 会通过 `codex exec` 生成图片。
+3. 如果两者都无法使用，Doufu 会提供完整的提示词。请将提示词和照片一起发给 ChatGPT 或其他支持参考图的图像工具。
+
+## 安装
+
+### Claude Code（Plugin Marketplace）
+
+```
+/plugin marketplace add justmaocom/doufu
+/plugin install doufu@doufu
+```
+
+### OpenAI Codex（Plugin Marketplace）
+
+```bash
+codex plugin marketplace add justmaocom/doufu
+codex plugin add doufu@doufu
+```
+
+### Agent Skills CLI
+
+```bash
+npx skills add justmaocom/doufu
+```
+
+### Claude.ai／Claude Desktop
+
+1. 下载本项目，将技能文件夹打包成 ZIP 文件。
+
+   ```bash
+   cd skills && zip -r ../doufu.zip doufu
+   ```
+
+2. 在 Claude 中选择 **Plugins → Add → Upload plugin**，上传 `doufu.zip`。如果侧边栏显示 **Customize**，请选择 **Customize → Skills → + → Create skill → Upload a skill**。
+
+### 手动安装
+
+将 `skills/doufu` 复制到个人的 Claude 技能目录。
+
+```bash
+cp -R skills/doufu ~/.claude/skills/doufu
+```
+
+## 使用方法
+
+附上一张照片，然后告诉 Doufu 你想做什么。
+
+> 帮我把这张猫咪照片做成新年斗方红包。
+
+Doufu 会一次询问尚未指定的风格、吉祥话与落款，跳过的选项会使用默认值，接着生成并检查图片。
+
+## 隐私
+
+- 照片会发送给图像模型处理。
+- 如果照片中有人物，生成图片前 Doufu 会先请你确认已获得每个人的同意。
+- 图像模型会重绘 Logo，结果可能与原始文件有差异。如果品牌规范要求原样使用 Logo，Doufu 就不适合这项用途。
+
+## 目录结构
+
+```text
+.
+├── .claude-plugin/
+│   ├── plugin.json          # Claude Code 插件清单
+│   └── marketplace.json     # Claude Code 插件市场清单
+├── .codex-plugin/
+│   └── plugin.json          # OpenAI Codex 插件清单
+├── .agents/plugins/
+│   └── marketplace.json     # OpenAI Codex 插件市场清单
+└── skills/doufu/
+    ├── SKILL.md             # 技能主流程
+    ├── agents/
+    │   └── openai.yaml      # Codex 界面信息（显示名称、图标、默认提示词）
+    ├── assets/              # 技能与 Codex、Claude 插件共用的透明背景图标
+    └── references/
+        ├── subjects.md      # 人像、宠物及 Logo 的主体描述
+        ├── styles.md        # 四种风格
+        ├── phrases.md       # 吉祥话与落款（每年更新）
+        └── format.md        # 构图原则
+```
+
+## 年度维护
+
+只有 [phrases.md](skills/doufu/references/phrases.md) 包含年份相关内容，包括生肖、干支、春节日期与默认落款。每年更新后，请将 `.claude-plugin/plugin.json`、`.codex-plugin/plugin.json` 的 `version` 与 `skills/doufu/SKILL.md` 的 `metadata.version` 同步调高至相同版本，已安装的用户才能收到更新。
+
+## 许可证
+
+[MIT](LICENSE)

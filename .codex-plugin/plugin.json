@@ -1,0 +1,45 @@
+{
+  "name": "doufu",
+  "version": "1.0.0",
+  "description": "Redesign a photo (portrait, pet, or brand logo) into a personalized Lunar New Year doufang (斗方) red-envelope image, in nianhua, papercut, gilded, or chibi style.",
+  "author": {
+    "name": "JustMao",
+    "url": "https://github.com/justmaocom"
+  },
+  "homepage": "https://github.com/justmaocom/doufu",
+  "repository": "https://github.com/justmaocom/doufu",
+  "license": "MIT",
+  "keywords": [
+    "lunar-new-year",
+    "chinese-new-year",
+    "doufang",
+    "red-envelope",
+    "spring-couplet",
+    "image-generation",
+    "斗方",
+    "紅包",
+    "春聯"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Doufu 斗方紅包",
+    "shortDescription": "Turn a photo into a Lunar New Year doufang red envelope",
+    "longDescription": "Redesign a portrait, pet photo, or brand logo into a personalized Lunar New Year doufang (斗方) red-envelope image. Choose from nianhua (年畫), papercut (剪紙), gilded (燙金), or chibi (Q 版) styles, pick a four-character greeting and signature, and the skill composes the layout around the photo, generates the image, and checks the lettering and likeness before delivering it.",
+    "developerName": "JustMao",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/justmaocom/doufu",
+    "defaultPrompt": [
+      "Turn this photo of my cat into a Lunar New Year doufang red envelope.",
+      "Make a papercut-style doufang red envelope from our family photo.",
+      "Design a gilded doufang greeting image around our brand logo."
+    ],
+    "brandColor": "#C8102E",
+    "composerIcon": "./skills/doufu/assets/doufu-128.png",
+    "logo": "./skills/doufu/assets/doufu-512.png",
+    "screenshots": []
+  }
+}

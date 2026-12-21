@@ -1,0 +1,5 @@
+.DS_Store
+
+# 產生的圖片與打包檔
+doufu.png
+*.zip

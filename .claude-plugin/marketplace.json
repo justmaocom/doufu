@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "doufu",
+  "description": "Lunar New Year doufang (斗方) red-envelope image skill.",
+  "owner": {
+    "name": "JustMao",
+    "url": "https://github.com/justmaocom"
+  },
+  "plugins": [
+    {
+      "name": "doufu",
+      "source": "./",
+      "description": "Redesign a photo (portrait, pet, or brand logo) into a personalized Lunar New Year doufang (斗方) red-envelope image.",
+      "category": "design",
+      "homepage": "https://github.com/justmaocom/doufu"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Doufu 斗方紅包"
+  short_description: "Turn a photo into a Lunar New Year doufang red envelope"
+  icon_small: "./assets/doufu-128.png"
+  icon_large: "./assets/doufu-512.png"
+  brand_color: "#C8102E"
+  default_prompt: "Use $doufu to turn the attached photo into a Lunar New Year doufang red envelope."
