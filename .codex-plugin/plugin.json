@@ -1,7 +1,7 @@
 {
   "name": "doufu",
-  "version": "1.1.0",
-  "description": "Turn a portrait, pet photo, landscape, or brand logo into a Lunar New Year doufang (斗方) red envelope with contemporary or classic lettering and artwork.",
+  "version": "1.2.0",
+  "description": "Turn a portrait, pet photo, landscape, or brand logo into a Lunar New Year doufang (斗方) red envelope. Choose from 12 styles, including vintage signs and geometric art, or describe your own.",
   "author": {
     "name": "JustMao",
     "url": "https://github.com/justmaocom"
@@ -24,7 +24,7 @@
   "interface": {
     "displayName": "Doufu 斗方紅包",
     "shortDescription": "Turn a photo into a Lunar New Year doufang red envelope",
-    "longDescription": "Choose a typographic poster, risograph, jacquard, ink painting, traditional New Year print, papercut, gold foil, or chibi illustration. Doufu uses the shapes in your photo to arrange the artwork, four-character greeting and signature on a red diamond. It checks the lettering, likeness and layout before delivery.",
+    "longDescription": "Choose a typographic poster, risograph, vintage shop sign, geometric design, jacquard, ink painting, wax crayon drawing, clay relief, traditional New Year print, papercut, gold foil or chibi illustration. Doufu uses the shapes in your photo to arrange the artwork, four-character greeting and signature on a red diamond. It checks the lettering, likeness and layout before delivery.",
     "developerName": "JustMao",
     "category": "Creativity",
     "capabilities": [
@@ -33,9 +33,9 @@
     ],
     "websiteURL": "https://github.com/justmaocom/doufu",
     "defaultPrompt": [
-      "Turn this cat photo into a Lunar New Year doufang in a risograph style.",
+      "Turn this cat photo into a Lunar New Year doufang in the style of a vintage shop sign.",
       "Make a papercut-style doufang red envelope from our family photo.",
-      "Design a gilded doufang greeting image around our brand logo."
+      "Design a geometric doufang around our brand logo. Keep the logo intact."
     ],
     "brandColor": "#C8102E",
     "composerIcon": "./skills/doufu/assets/doufu-128.png",

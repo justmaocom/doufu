@@ -16,7 +16,7 @@
 
 Doufu 能把人像、宠物照片、风景照或品牌 Logo 设计成专属的农历新年斗方红包图。它会将方形红纸转成菱形，根据照片安排主体和四字吉祥话的位置。「斗福」取斗方的「斗」，加上福气的「福」。
 
-## 一只黑猫，四种风格
+## 一只黑猫，十二种风格
 
 <table>
   <tr>
@@ -39,12 +39,52 @@ Doufu 能把人像、宠物照片、风景照或品牌 Logo 设计成专属的�
       <strong>留红水墨</strong>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./docs/styles/05-retro.png"><img src="./docs/styles/05-retro.png" alt="黑猫抬头望向拱形的手绘招牌字，奶油色笔画带着深绿色阴影"></a><br>
+      <strong>怀旧招牌</strong>
+    </td>
+    <td align="center" width="50%">
+      <a href="./docs/styles/06-geometric.png"><img src="./docs/styles/06-geometric.png" alt="圆弧和三角形拼出黑猫的轮廓，竖排吉祥话与前腿平行"></a><br>
+      <strong>几何图形</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./docs/styles/07-crayon.png"><img src="./docs/styles/07-crayon.png" alt="蓝紫色蜡笔画出黑猫的毛发，卷尾上方是两列黄色手写字"></a><br>
+      <strong>蜡笔手绘</strong>
+    </td>
+    <td align="center" width="50%">
+      <a href="./docs/styles/08-clay.png"><img src="./docs/styles/08-clay.png" alt="黑色黏土卷成猫尾，猫爪下方排着立体的米白色吉祥话"></a><br>
+      <strong>黏土浮雕</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./docs/styles/09-nianhua.png"><img src="./docs/styles/09-nianhua.png" alt="木刻年画里，黑猫脚下的青绿云纹呼应卷尾，右侧是两列金黄大字"></a><br>
+      <strong>年画</strong>
+    </td>
+    <td align="center" width="50%">
+      <a href="./docs/styles/10-papercut.png"><img src="./docs/styles/10-papercut.png" alt="红纸上剪出一排月牙纹，沿着猫尾环绕「春日」落款"></a><br>
+      <strong>剪纸</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./docs/styles/11-gilded.png"><img src="./docs/styles/11-gilded.png" alt="酒红纸上用烫金细线勾出猫的侧影，旁边是竖排金色吉祥话"></a><br>
+      <strong>烫金</strong>
+    </td>
+    <td align="center" width="50%">
+      <a href="./docs/styles/12-chibi.png"><img src="./docs/styles/12-chibi.png" alt="大头小身的黑猫睁大眼睛，抬头望向活泼的奶油色手写字"></a><br>
+      <strong>Q 版</strong>
+    </td>
+  </tr>
 </table>
 
 ## 功能
 
 - Doufu 会找出并保留**主体特征**，例如人物的笑容、猫咪的花纹、地标的轮廓或 Logo 的外形。
-- Doufu 会根据照片优先推荐**字构海报、孔版叠印、提花织锦、留红水墨**中的一款。你也可以指定年画、剪纸、烫金、Q 版，或用自己的话描述想要的风格。
+- 你可以从上方 **12 种风格**中挑选，也可以用自己的话描述想要的效果。没指定时，Doufu 会根据照片从前八款中推荐一款。
 - Doufu 会查询农历，根据当年生肖和照片推荐**三句四字吉祥话**。你可以从中挑选，也可以自行输入。落款最多 10 个字，图中文字使用繁体中文。
 - Doufu 会根据照片中的姿态、视线或轮廓**安排文字与装饰的位置**。
 - 生成图片后，Doufu 会**自动检查**文字、方向、主体特征与布局，发现问题时最多重试两次。
@@ -103,11 +143,15 @@ cp -R skills/doufu ~/.claude/skills/doufu
 
 > 帮我把这张猫咪照片做成新年斗方红包。
 
-同一张卷尾猫的照片，可以试试两种构图。
+同一张卷尾猫的照片，可以试试不同的构图。
 
 > 做成字构海报。把猫放大，让吉祥话的大字沿着下巴排。
 
 > 换成孔版叠印。保留整只猫，把落款放进尾巴卷起来的空间。
+
+> 想要怀旧一点，像台湾老店的手绘招牌。让吉祥话在猫耳上方排成弧形。
+
+> 换成几何图形。用圆弧画出卷尾，让吉祥话沿着前腿竖排。
 
 Doufu 会一次询问尚未指定的风格、吉祥话与落款。你可以回复吉祥话的编号，或直接输入四个字。如果已有喜欢的吉祥话，也可以在上传照片时一并提供。跳过的选项会采用推荐值，接着 Doufu 会生成并检查图片。
 
