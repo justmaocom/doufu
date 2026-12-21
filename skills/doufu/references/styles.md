@@ -1,56 +1,56 @@
-# Styles
+# Choosing a style
 
-Use the Scene's medium, palette, and lettering in [Style]. Name only the motifs chosen for [Layout]. Adapt their shape and placement to the photo. If the subject blends into the red paper, use a contrasting outline or a lighter area that follows its silhouette.
+Honour a requested style, including a description in the user's own words. Otherwise recommend one of the first four directions based on what stands out in the photo. Use the last four when the user wants a classic or playful treatment. Show the Chinese name and explain the recommendation in one sentence about this photo. Offer the other names in two short groups, contemporary and classic.
 
-For a `person` or `pet`, adapt the Subject treatment to the pose, expression, and visible features. In full colour, keep distinctive subject colours and echo them in the design. In papercut or foil, translate markings into cuts or lines.
-
-For a `landscape`, render the whole place in the Scene's medium and omit the Subject treatment. The red paper can stand in for the sky or another large open area. For a `logo`, apply the Scene only outside the mark and omit the Subject treatment.
-
-Show the user each style by its Chinese name.
-
-| Style | Chinese name | Recommend for |
+| Style | Chinese name | What to look for |
 | --- | --- | --- |
-| `nianhua` | 年畫 | person, pet, landscape |
-| `papercut` | 剪紙 | pet, person, landscape |
-| `gilded` | 燙金 | logo, a minimal portrait |
-| `chibi` | Q 版 | pet, children |
+| `poster` | 字構海報 | A strong profile, gaze or compact mark that can sit against large type |
+| `riso` | 孔版疊印 | A sweeping gesture, overlapping figures or receding planes |
+| `jacquard` | 提花織錦 | A distinctive repeat in markings, fabric, a façade or a logo |
+| `ink` | 留紅水墨 | A single expressive contour, a still pose or a landscape with open sky |
+| `nianhua` | 年畫 | A lively group or a scene with strong local colour |
+| `papercut` | 剪紙 | A silhouette with recognisable gaps between forms |
+| `gilded` | 燙金 | A fine wordmark or an economical line portrait |
+| `chibi` | Q 版 | A playful expression or gesture |
 
-## nianhua
+## Building [Style]
 
-Scene:
+Write one coherent direction in English. Take the medium, palette and lettering from the chosen entry and describe where its characteristic effect happens in [Layout]. For a custom request, make the same decisions from the user's brief. Keep the signature simpler than the greeting, with solid, high-contrast strokes.
 
-> Traditional Chinese woodblock New Year print (nianhua). Base the design on flat vermilion, golden yellow, jade green, indigo, and off-white. Lines carry a carved woodblock texture, colour layers sit slightly off register, and the paper shows visible fibres. Possible motifs include peonies, ruyi clouds, or gold ingots. The large characters are gold regular script (kaishu) with full, heavy strokes. The whole image looks hand-printed and flat, without gradients, realistic lighting, 3D shading, or neon colours.
+Preserve identifying colours in full colour. In limited inks, preserve the positions, edges and relative lightness of distinctive markings. Keep texture effects clear of eyes, identifying details and lettering. For landscapes apply the medium across the scene. For logos keep all effects outside the original mark and its clear space, even when the mark supplies a shape for the design.
 
-Subject:
+## Contemporary
 
-> The subject has bold black outlines and flat colour fills. Soft red blush is optional where it suits the face and leaves characteristic markings clear.
+### poster
 
-## papercut
+Build a typographic poster. Set the greeting in oversized, closely spaced ivory Traditional Chinese heavy sans serif (heiti) with square terminals and open counters. Use a straight edge or a step between characters to frame a precise photographic cutout. Let a chin, roofline or gesture approach that edge without covering strokes. Keep fine photographic detail, strip away the background and echo one colour from the photo against flat vermilion. No sticker outline or extra cover copy.
 
-Scene:
+### riso
 
-> Chinese papercut (jianzhi). The colours are red, off-white, and a little gold. Motifs such as plum blossoms or clouds are cut from paper, each with a faint drop shadow as if pasted on. The large characters are gold clerical script (lishu). Everything looks cut from flat paper, without gradients, painted colour, or photographic texture.
+Make a risograph print on vermilion with midnight blue, fluorescent apricot and opaque chalk white. Reduce the subject to a few interlocking shapes. Let two translucent inks overlap at a turn in the form to create a third colour. Break one plane into coarse halftone dots and allow slight ink drift on an outer edge. Hand-letter the greeting in chunky white monoline strokes with a steady baseline and crisp edges.
 
-Subject:
+### jacquard
 
-> The subject is cut from a single sheet of red paper. Off-white cut-out lines and dots define its contours and distinctive features.
+Design a flat jacquard textile on madder red. Translate the subject into broad fields of woven colour with stepped contours and finer thread changes at the face or other identifying features. Take one small shape from the photo and repeat it in a narrow woven band that follows the subject's movement. Let the repeat open into plain red weave near the words. Use ecru, dark aubergine and one accent sampled from the photo. Set the greeting in sturdy ecru square lettering with subtly stepped corners. Keep individual strokes continuous.
 
-## gilded
+### ink
 
-Scene:
+Let the red paper carry the light in a contemporary ink painting. Describe the dominant contour in one loaded blue-black brush stroke that runs dry as it turns. Use dilute washes for receding forms, precise dark touches for likeness and a few opaque shell-white highlights. Leave a broad connected area of untouched cinnabar, with the greeting in a narrow column or row of widely spaced white Song type. Keep the dry brush texture in the picture alone.
 
-> Minimal gold hot-foil print. Use bright red, deep wine red, and gold with a subtle metallic sheen like foil stamping. A few fine gold lines can suggest clouds. The large characters are gold Song or clerical script. The look stays spare and elegant, without cartoon elements or busy patterns.
+## Classic
 
-Subject:
+### nianhua
 
-> Fine, single-weight gold lines trace the subject's outline and key details against deep wine red.
+Print a flat woodblock New Year scene in vermilion, jade, indigo and warm yellow. Give the subject carved black outlines, flat fills and visible paper fibres. Let a contour from the photo set the rhythm of the gouge marks. Use full, heavy regular script (kaishu) in pale yellow.
 
-## chibi
+### papercut
 
-Scene:
+Cut the subject from one connected red sheet over warm white paper. Describe markings with deliberate slits and openings, carrying their shape into the surrounding cuts. Cut the greeting in broad white clerical script (lishu) with generous gaps between strokes. Keep the layered edges crisp and flat.
 
-> Cute chibi illustration. The palette is bright red, golden yellow, peach, and off-white. Motifs such as small lanterns, firecrackers, or lucky clouds share the same chibi style. The large characters are gold, rounded brush calligraphy. Every face is sweet and friendly.
+### gilded
 
-Subject:
+Stamp fine gold lines on deep wine-red paper. Trace the subject's defining contours and let one line extend into the open field to guide the eye to the greeting. Use gold Song type. Confine the metallic glint to the stamped strokes and leave the remaining paper matte.
 
-> The subject has a big head and a small body, rounded lines, and soft flat colour with light shading. The eyes are bright and keep their shape from the photo, such as smiling crescents or eyes behind glasses. It wears New Year clothing or an accessory, such as a small red tang jacket or a gold bell.
+### chibi
+
+Use rounded ink lines, peach, cream and a bright accent from the photo on red. For people and pets, enlarge the head relative to the body while keeping facial proportions, eye shape and expression. Echo the gesture in the bounce of the cream brush lettering. Keep the original outfit and accessories unless the user requests a change.

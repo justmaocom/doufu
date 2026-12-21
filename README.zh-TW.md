@@ -16,10 +16,35 @@
 
 Doufu 能把人像、寵物照片、風景照或品牌 Logo 設計成專屬的農曆新年斗方紅包圖。它會將方形紅紙轉成菱形，依照照片安排主體和四字吉祥話的位置。「斗福」取斗方的「斗」，加上福氣的「福」。
 
+## 一隻黑貓，四種風格
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./docs/styles/01-poster.png"><img src="./docs/styles/01-poster.png" alt="黑貓側臉旁，米白粗體吉祥話排成兩欄"></a><br>
+      <strong>字構海報</strong>
+    </td>
+    <td align="center" width="50%">
+      <a href="./docs/styles/02-riso.png"><img src="./docs/styles/02-riso.png" alt="深藍和杏橘網點疊出黑貓的輪廓，落款藏在捲尾裡"></a><br>
+      <strong>孔版疊印</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./docs/styles/03-jacquard.png"><img src="./docs/styles/03-jacquard.png" alt="葉形織紋呼應黑貓胸前的白毛"></a><br>
+      <strong>提花織錦</strong>
+    </td>
+    <td align="center" width="50%">
+      <a href="./docs/styles/04-ink.png"><img src="./docs/styles/04-ink.png" alt="枯筆沿著貓尾向左掃開，吉祥話橫排在上方的紅紙留白處"></a><br>
+      <strong>留紅水墨</strong>
+    </td>
+  </tr>
+</table>
+
 ## 功能
 
 - Doufu 會找出並保留**主體特徵**，例如人物的笑容、貓咪的花紋、地標的輪廓或 Logo 的外形。
-- 你可以從年畫、剪紙、燙金、Q 版**四種風格**中挑選，也可以讓 Doufu 依照片推薦。
+- Doufu 會依照片優先推薦**字構海報、孔版疊印、提花織錦、留紅水墨**其中一款。你也可以指定年畫、剪紙、燙金、Q 版，或用自己的話描述想要的風格。
 - Doufu 會查詢農曆，依當年生肖和照片推薦**三句四字吉祥話**。你可以從中挑選，也可以自行輸入。落款最多 10 個字，圖中文字使用繁體中文。
 - Doufu 會依照片中的姿態、視線或輪廓**安排文字與裝飾的位置**。
 - 產圖後，Doufu 會**自動檢查**文字、方向、主體特徵與版面，發現問題時最多重試兩次。
@@ -78,6 +103,12 @@ cp -R skills/doufu ~/.claude/skills/doufu
 
 > 幫我把這張貓咪照片做成新年斗方紅包。
 
+同一張捲尾貓的照片，可以試試兩種構圖。
+
+> 做成字構海報。把貓放大，讓吉祥話的大字沿著下巴排。
+
+> 換成孔版疊印。保留整隻貓，把落款放進尾巴捲起來的空間。
+
 Doufu 會一次詢問尚未指定的風格、吉祥話與落款。你可以回覆吉祥話的編號，或直接輸入四個字。已有喜歡的吉祥話，也可以在傳照片時一併提供。跳過的選項會採用推薦值，接著 Doufu 會產圖並檢查。
 
 Doufu 預設使用目前的農曆年。如果你在為下一個春節準備紅包，可以直接告訴 Doufu。也可以指定年份或生肖。若無法確認年份，Doufu 會推薦不限定年份的吉祥話與落款。
@@ -99,6 +130,7 @@ Doufu 預設使用目前的農曆年。如果你在為下一個春節準備紅�
 │   └── plugin.json          # OpenAI Codex plugin 清單
 ├── .agents/plugins/
 │   └── marketplace.json     # OpenAI Codex marketplace 清單
+├── docs/styles/              # README 風格示意圖
 └── skills/doufu/
     ├── SKILL.md             # Skill 主流程
     ├── agents/
@@ -106,7 +138,7 @@ Doufu 預設使用目前的農曆年。如果你在為下一個春節準備紅�
     ├── assets/              # Skill、Codex 外掛與 Claude 外掛共用的透明底圖示
     └── references/
         ├── subjects.md      # 人像／寵物／風景／Logo 的主體描述
-        ├── styles.md        # 四種風格
+        ├── styles.md        # 風格推薦、媒材與字體
         ├── phrases.md       # 農曆年份查詢、吉祥話推薦與落款
         └── format.md        # 構圖原則
 ```

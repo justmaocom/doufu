@@ -6,13 +6,13 @@ Pick the type from the photo. Copy its paragraph into [Subject] and replace `{tr
 
 The photo shows people. Before generating, tell the user the photo goes to the host's image model, and confirm that everyone pictured agrees.
 
-> The subject is the people in the photo, with the same number of people. Keep each person's face shape, facial proportions, hairstyle, hair colour, skin tone, apparent age, gender, and expression exactly as in the photo, especially: {traits}. Keep identifying details such as glasses, moles, and facial hair. Clothing may change to festive New Year attire.
+> The subject is the people in the photo, with the same number of people. Keep each person's face shape, facial proportions, hairstyle, hair colour, skin tone, apparent age, gender, and expression exactly as in the photo, especially: {traits}. Keep identifying details such as glasses, moles, and facial hair. Keep the original clothing unless a change was requested.
 
 ## pet
 
 The photo shows an animal.
 
-> Preserve the animal's pose and the visible features of its breed, build, colouring, eyes, and markings, especially: {traits}. Keep the same view of its face. An optional New Year accessory must leave these features clear.
+> Preserve the animal's pose and the visible features of its breed, build, colouring, eyes, and markings, especially: {traits}. Keep the same view of its face. Keep the original accessories unless a change was requested.
 
 ## landscape
 

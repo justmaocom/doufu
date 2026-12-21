@@ -1,7 +1,7 @@
 {
   "name": "doufu",
   "version": "1.1.0",
-  "description": "Redesign a photo (portrait, pet, landscape, or brand logo) into a personalized Lunar New Year doufang (斗方) red-envelope image, in nianhua, papercut, gilded, or chibi style.",
+  "description": "Turn a portrait, pet photo, landscape, or brand logo into a Lunar New Year doufang (斗方) red envelope with contemporary or classic lettering and artwork.",
   "author": {
     "name": "JustMao",
     "url": "https://github.com/justmaocom"

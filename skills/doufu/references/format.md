@@ -6,10 +6,15 @@ Centre the red diamond on the canvas with 5% clear space at each tip. Design wit
 
 - Follow a visible contour, gesture, gaze, or relationship between subjects. Describe where it starts and ends on the paper. Set the scale and crop to preserve the features that carry the likeness. You can discard distracting scenery and recompose the subject.
 - Fit the greeting into the open space this creates. Give it enough width for full upright strokes where the diamond narrows. Place the smaller signature where it balances the image, with each character about 3% of the image width or larger and at least one character's width from the paper's edge. A signature with a space can break there into two lines or columns. In [Text], map each character to a position in reading order, including which column or group comes first. Quote the actual wording only in [Text].
-- Carry a shape, colour, or rhythm from the photo into the rest of the design. It might guide the spacing of strokes, the path of a branch, or the edge of an unprinted area. Select or omit motifs from the chosen style to keep that relationship clear. Leave quiet space around faces, marks, and lettering.
+- Reserve a patch of uninterrupted red where the eye can rest. Choose one visual idea from the photo to carry through the design. Skip stock holiday ornaments unless requested or meaningful to this particular photo. The red paper and greeting already signal the occasion.
+- Check the outer corners of the lettering against the slopes. For a large block, leave a visible strip of red beyond the outermost strokes. If space runs out, move the block inward or change the line breaks before shrinking the type.
+- When asked for another direction, change what catches the eye first and how the words fit around it. A palette swap alone leaves the same composition.
 
-## How a change of pose can change the whole design
+## One photo, two readings
 
-A cat reaching up to the right could rise from the lower left, its paw just short of the first character of a descending inscription on the right. A few blossoms follow the reach. The signature tucks beside the hind paws.
+A seated cat looks up to the right, its white bib tapering to a point, its tail curled to the left.
 
-The same cat sleeping with its tail curled around its nose could anchor the middle of the paper. Let the tail itself enclose a pocket of red for the signature. A horizontal greeting above the back and a single curved cloud below echo the low, wide silhouette.
+- For a **poster**, crop in from the lower left. Align the rising edge of the bib with the near edge of a large two-column greeting, leaving a narrow red gap at the chin. Read the right column first. Place the signature below the block and leave the field above the ears empty.
+- For a **risograph**, pull back to show the whole curl. Echo the bend of the haunch with two overlapping ink shapes. Place the signature inside the curl and a single descending greeting beside the chest. Leave red between the back and the raised tail.
+
+For a skyline, the same decision might turn on the rhythm of windows or the sweep of a roof. In jacquard, carry the window spacing into a woven band interrupted by the greeting. In ink, let a dry stroke along the roof dissolve into an open red sky that holds the words.
