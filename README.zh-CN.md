@@ -16,10 +16,35 @@
 
 Doufu 能把人像、宠物照片、风景照或品牌 Logo 设计成专属的农历新年斗方红包图。它会将方形红纸转成菱形，根据照片安排主体和四字吉祥话的位置。「斗福」取斗方的「斗」，加上福气的「福」。
 
+## 一只黑猫，四种风格
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./docs/styles/01-poster.png"><img src="./docs/styles/01-poster.png" alt="黑猫侧脸旁，米白粗体吉祥话排成两列"></a><br>
+      <strong>字构海报</strong>
+    </td>
+    <td align="center" width="50%">
+      <a href="./docs/styles/02-riso.png"><img src="./docs/styles/02-riso.png" alt="深蓝和杏橘网点叠出黑猫的轮廓，落款藏在卷尾里"></a><br>
+      <strong>孔版叠印</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./docs/styles/03-jacquard.png"><img src="./docs/styles/03-jacquard.png" alt="叶形织纹呼应黑猫胸前的白毛"></a><br>
+      <strong>提花织锦</strong>
+    </td>
+    <td align="center" width="50%">
+      <a href="./docs/styles/04-ink.png"><img src="./docs/styles/04-ink.png" alt="枯笔沿着猫尾向左扫开，吉祥话横排在上方的红纸留白处"></a><br>
+      <strong>留红水墨</strong>
+    </td>
+  </tr>
+</table>
+
 ## 功能
 
 - Doufu 会找出并保留**主体特征**，例如人物的笑容、猫咪的花纹、地标的轮廓或 Logo 的外形。
-- 你可以从年画、剪纸、烫金、Q 版**四种风格**中挑选，也可以让 Doufu 根据照片推荐。
+- Doufu 会根据照片优先推荐**字构海报、孔版叠印、提花织锦、留红水墨**中的一款。你也可以指定年画、剪纸、烫金、Q 版，或用自己的话描述想要的风格。
 - Doufu 会查询农历，根据当年生肖和照片推荐**三句四字吉祥话**。你可以从中挑选，也可以自行输入。落款最多 10 个字，图中文字使用繁体中文。
 - Doufu 会根据照片中的姿态、视线或轮廓**安排文字与装饰的位置**。
 - 生成图片后，Doufu 会**自动检查**文字、方向、主体特征与布局，发现问题时最多重试两次。
@@ -78,6 +103,12 @@ cp -R skills/doufu ~/.claude/skills/doufu
 
 > 帮我把这张猫咪照片做成新年斗方红包。
 
+同一张卷尾猫的照片，可以试试两种构图。
+
+> 做成字构海报。把猫放大，让吉祥话的大字沿着下巴排。
+
+> 换成孔版叠印。保留整只猫，把落款放进尾巴卷起来的空间。
+
 Doufu 会一次询问尚未指定的风格、吉祥话与落款。你可以回复吉祥话的编号，或直接输入四个字。如果已有喜欢的吉祥话，也可以在上传照片时一并提供。跳过的选项会采用推荐值，接着 Doufu 会生成并检查图片。
 
 Doufu 默认使用当前农历年。如果你在为下一个春节准备红包，可以直接告诉 Doufu。也可以指定年份或生肖。若无法确认年份，Doufu 会推荐不限定年份的吉祥话与落款。
@@ -99,6 +130,7 @@ Doufu 默认使用当前农历年。如果你在为下一个春节准备红包�
 │   └── plugin.json          # OpenAI Codex 插件清单
 ├── .agents/plugins/
 │   └── marketplace.json     # OpenAI Codex 插件市场清单
+├── docs/styles/              # README 风格示意图
 └── skills/doufu/
     ├── SKILL.md             # 技能主流程
     ├── agents/
@@ -106,7 +138,7 @@ Doufu 默认使用当前农历年。如果你在为下一个春节准备红包�
     ├── assets/              # 技能与 Codex、Claude 插件共用的透明背景图标
     └── references/
         ├── subjects.md      # 人像、宠物、风景及 Logo 的主体描述
-        ├── styles.md        # 四种风格
+        ├── styles.md        # 风格推荐、媒材与字体
         ├── phrases.md       # 农历年份查询、吉祥话推荐与落款
         └── format.md        # 构图原则
 ```
