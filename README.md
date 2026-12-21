@@ -2,11 +2,10 @@
   <img src="./skills/doufu/assets/doufu-512.png" width="128" height="128" alt="Doufu">
 </p>
 
-<h1 align="center">Doufu 斗福</h1>
+<h1 align="center">Doufu</h1>
 
 <p align="center">
-  一張圖，斗出你的專屬福氣。<br>
-  <em>One photo, a blessing made just for you.</em>
+  One photo, a blessing made just for you.
 </p>
 
 <p align="center">
@@ -15,7 +14,7 @@
   <a href="./README.zh-CN.md">简体中文</a>
 </p>
 
-Doufu is an agent skill that turns a portrait, pet photo, landscape, or brand logo into a personalized Lunar New Year red envelope design. It arranges the artwork and a four-character greeting on a *doufang* (斗方), a square of red paper turned on its point. The name 斗福 (*dòu fú*) joins the 斗 of doufang with 福, good fortune.
+Doufu is an agent skill that turns a portrait, pet photo, landscape, or brand logo into a personalized Lunar New Year red envelope design. It arranges the artwork and a four-character greeting on a *doufang*, a square of red paper turned on its point. The name Doufu joins the *dou* of doufang with *fu*, good fortune.
 
 ## One cat, four styles
 
@@ -23,21 +22,21 @@ Doufu is an agent skill that turns a portrait, pet photo, landscape, or brand lo
   <tr>
     <td align="center" width="50%">
       <a href="./docs/styles/01-poster.png"><img src="./docs/styles/01-poster.png" alt="A black cat in profile beside two columns of bold ivory type"></a><br>
-      <strong>Typographic poster · 字構海報</strong>
+      <strong>Typographic poster</strong>
     </td>
     <td align="center" width="50%">
       <a href="./docs/styles/02-riso.png"><img src="./docs/styles/02-riso.png" alt="A blue and apricot halftone cat with the signature inside its curled tail"></a><br>
-      <strong>Risograph · 孔版疊印</strong>
+      <strong>Risograph</strong>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <a href="./docs/styles/03-jacquard.png"><img src="./docs/styles/03-jacquard.png" alt="A woven leaf pattern echoes the white fur on the cat’s chest"></a><br>
-      <strong>Jacquard · 提花織錦</strong>
+      <strong>Jacquard</strong>
     </td>
     <td align="center" width="50%">
       <a href="./docs/styles/04-ink.png"><img src="./docs/styles/04-ink.png" alt="A dry brushstroke sweeps along the tail beneath a widely spaced greeting"></a><br>
-      <strong>Ink painting · 留紅水墨</strong>
+      <strong>Ink painting</strong>
     </td>
   </tr>
 </table>
@@ -45,7 +44,7 @@ Doufu is an agent skill that turns a portrait, pet photo, landscape, or brand lo
 ## Features
 
 - Doufu identifies **distinctive details** to preserve, such as a person’s smile, a cat’s markings, a landmark’s silhouette, or the shape of a logo.
-- Doufu recommends a **contemporary style** based on your photo. Choose a typographic poster (字構海報), risograph (孔版疊印), jacquard (提花織錦) or ink painting (留紅水墨). You can also request a traditional New Year print (年畫), papercut (剪紙), gold foil (燙金), chibi (Q 版) or describe your own idea.
+- Doufu recommends a **contemporary style** based on your photo. Choose a typographic poster, risograph, jacquard or ink painting. You can also request a traditional New Year print, papercut, gold foil, chibi or describe your own idea.
 - Doufu checks the lunar calendar and suggests **three four-character greetings** based on the zodiac animal and your photo. Pick one or write your own. You can also add a signature of up to 10 characters. The lettering uses Traditional Chinese.
 - The subject’s pose, gaze, or silhouette guides the **layout** of the text and decorations.
 - Doufu **checks the image** for accurate text, orientation, likeness, and composition. If it spots a problem, it makes up to two more attempts.
