@@ -4,7 +4,7 @@ description: Redesign a user's photo (portrait, pet, landscape, or brand logo) i
 license: MIT
 metadata:
   author: JustMao
-  version: "1.2.0"
+  version: "1.2.1"
   homepage: https://github.com/justmaocom/doufu
 ---
 
